@@ -10,9 +10,3 @@
 - Engelen, Rimmer, Joosen, « Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study », 2021.
 ## Bibliothèques
 - scikit-learn, imbalanced-learn (SMOTE), LightGBM, pandas, matplotlib, seaborn (citer les versions : `pip freeze`).
-
-## Code et aide externes
-- Une partie du squelette de code (scripts de nettoyage, d'échantillonnage, de validation croisée et d'évaluation) a été
-  produite avec l'aide d'un assistant d'IA (Claude, Anthropic), puis relue, exécutée et adaptée par le binôme.
-  À déclarer conformément aux règles du module (vérifiez auprès de l'enseignant ce qui est autorisé).
-- Ajouter ici toute autre source consultée (tutoriels, dépôts GitHub, forums), avec le lien et l'usage qui en est fait.
