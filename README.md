@@ -1,7 +1,7 @@
 # IDS multi-classes sur CSE-CIC-IDS2018
 
 Projet de TP - module « Machine Learning pour la sécurité des réseaux » (Sujet 1 : système de détection d'intrusions).
-Binôme : _NOM1_ et _NOM2_ - Remise : 08/12/2026.
+Binôme : Oughlis Mohand Arab et Saidani Rabah - Remise : 08/12/2026.
 
 ## Données
 Dataset CSE-CIC-IDS2018 (CIC / Université du Nouveau-Brunswick et CSE), fichiers « Processed Traffic Data for ML Algorithms ».
