@@ -8,8 +8,6 @@
 ## Qualité des données (références de l'analyse critique)
 - Liu, Engelen et al., « Error Prevalence in NIDS Datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018 », 2022.
 - Engelen, Rimmer, Joosen, « Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study », 2021.
-  (compléter les détails bibliographiques exacts après lecture)
-
 ## Bibliothèques
 - scikit-learn, imbalanced-learn (SMOTE), LightGBM, pandas, matplotlib, seaborn (citer les versions : `pip freeze`).
 
