@@ -1,0 +1,11 @@
+vrai,predit,n,part_de_la_classe
+Benign,Infiltration,3184,0.398
+Infiltration,Benign,850,0.10651629072681704
+Benign,WebAttack,45,0.005625
+DoS,WebAttack,8,0.0014064697609001407
+DoS,Infiltration,5,0.0008790436005625879
+DoS,Benign,2,0.00035161744022503517
+Benign,BruteForce,1,0.000125
+Benign,DoS,1,0.000125
+WebAttack,DDoS,1,0.005917159763313609
+WebAttack,Infiltration,1,0.005917159763313609

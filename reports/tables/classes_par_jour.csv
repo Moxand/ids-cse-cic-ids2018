@@ -1,0 +1,11 @@
+day,Benign,Bot,Brute Force -Web,Brute Force -XSS,DDOS attack-HOIC,DDOS attack-LOIC-UDP,DDoS attacks-LOIC-HTTP,DoS attacks-GoldenEye,DoS attacks-Hulk,DoS attacks-SlowHTTPTest,DoS attacks-Slowloris,FTP-BruteForce,Infilteration,SQL Injection,SSH-Bruteforce
+Friday-02-03-2018,100000,100000,0,0,0,0,0,0,0,0,0,0,0,0,0
+Friday-16-02-2018,100000,0,0,0,0,0,0,0,100000,55,0,0,0,0,0
+Friday-23-02-2018,100000,0,340,150,0,0,0,0,0,0,0,0,0,51,0
+Thuesday-20-02-2018,100000,0,0,0,0,0,100000,0,0,0,0,0,0,0,0
+Thursday-01-03-2018,100000,0,0,0,0,0,0,0,0,0,0,0,82531,0,0
+Thursday-15-02-2018,100000,0,0,0,0,0,0,41392,0,0,9712,0,0,0,0
+Thursday-22-02-2018,100000,0,228,79,0,0,0,0,0,0,0,0,0,34,0
+Wednesday-14-02-2018,100000,0,0,0,0,0,0,0,0,0,0,53,0,0,94048
+Wednesday-21-02-2018,100000,0,0,0,100000,1730,0,0,0,0,0,0,0,0,0
+Wednesday-28-02-2018,100000,0,0,0,0,0,0,0,0,0,0,0,61421,0,0

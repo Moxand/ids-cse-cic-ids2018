@@ -1,0 +1,6 @@
+scenario,f1_macro,FPR,TPR
+toutes les variables,0.9052206672553141,0.403875,0.9769036840250481
+sans le top-1 : Init Fwd Win Byts,0.8888549193700482,0.411875,0.9771747675458808
+"sans le top-3 : Init Fwd Win Byts, Dst Port, Flow Duration",0.8090052588381481,0.477,0.9776627178833799
+"sans le top-5 : Init Fwd Win Byts, Dst Port, Flow Duration, Flow IAT Mean, Flow Pkts/s",0.8061080945297755,0.476625,0.9778795847000461
+sans Dst Port,0.8992654980254758,0.438125,0.9759006749979668

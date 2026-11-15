@@ -1,0 +1,35 @@
+{
+  "lignes_avant_dedup_global": 1691824,
+  "lignes_impliquees_conflits_etiquettes": 43690,
+  "lignes_apres_dedup_global": 1642194,
+  "familles_avant_filtre": {
+    "Benign": 974437,
+    "DDoS": 201730,
+    "DoS": 151159,
+    "Infiltration": 119968,
+    "Bot": 100000,
+    "BruteForce": 94042,
+    "WebAttack": 858
+  },
+  "familles_ecartees": [],
+  "familles_dans_echantillon": {
+    "BruteForce": 40000,
+    "DDoS": 40000,
+    "Benign": 40000,
+    "DoS": 40000,
+    "Bot": 40000,
+    "Infiltration": 40000,
+    "WebAttack": 858
+  },
+  "split_seed": 0,
+  "split_ecart_max_a_20pct": 0.0578,
+  "fenetres_10min_par_famille": {
+    "Benign": 470,
+    "Bot": 35,
+    "BruteForce": 11,
+    "DDoS": 17,
+    "DoS": 13,
+    "Infiltration": 31,
+    "WebAttack": 33
+  }
+}

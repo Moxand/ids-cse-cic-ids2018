@@ -1,0 +1,16 @@
+Label,count
+Benign,1000000
+Infilteration,143952
+Bot,100000
+DoS attacks-Hulk,100000
+DDoS attacks-LOIC-HTTP,100000
+DDOS attack-HOIC,100000
+SSH-Bruteforce,94048
+DoS attacks-GoldenEye,41392
+DoS attacks-Slowloris,9712
+DDOS attack-LOIC-UDP,1730
+Brute Force -Web,568
+Brute Force -XSS,229
+SQL Injection,85
+DoS attacks-SlowHTTPTest,55
+FTP-BruteForce,53

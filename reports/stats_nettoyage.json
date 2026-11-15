@@ -1,0 +1,178 @@
+{
+  "Friday-02-03-2018": {
+    "fichier": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 4050,
+    "doublons": 224923,
+    "classes_apres_nettoyage": {
+      "Benign": 675067,
+      "Bot": 144535
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "Bot": 100000
+    }
+  },
+  "Friday-16-02-2018": {
+    "fichier": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 1,
+    "timestamp_invalides": 0,
+    "nan_inf": 0,
+    "doublons": 456673,
+    "classes_apres_nettoyage": {
+      "Benign": 446647,
+      "DoS attacks-Hulk": 145199,
+      "DoS attacks-SlowHTTPTest": 55
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "DoS attacks-Hulk": 100000,
+      "DoS attacks-SlowHTTPTest": 55
+    }
+  },
+  "Friday-23-02-2018": {
+    "fichier": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 5708,
+    "doublons": 138314,
+    "classes_apres_nettoyage": {
+      "Benign": 904012,
+      "Brute Force -Web": 340,
+      "Brute Force -XSS": 150,
+      "SQL Injection": 51
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "Brute Force -Web": 340,
+      "Brute Force -XSS": 150,
+      "SQL Injection": 51
+    }
+  },
+  "Thuesday-20-02-2018": {
+    "fichier": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 7948748,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 59453,
+    "doublons": 1820193,
+    "classes_apres_nettoyage": {
+      "Benign": 5494090,
+      "DDoS attacks-LOIC-HTTP": 575012
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "DDoS attacks-LOIC-HTTP": 100000
+    }
+  },
+  "Thursday-01-03-2018": {
+    "fichier": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 331125,
+    "entetes_repetes": 25,
+    "timestamp_invalides": 0,
+    "nan_inf": 2919,
+    "doublons": 40251,
+    "classes_apres_nettoyage": {
+      "Benign": 205399,
+      "Infilteration": 82531
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "Infilteration": 82531
+    }
+  },
+  "Thursday-15-02-2018": {
+    "fichier": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 8027,
+    "doublons": 164307,
+    "classes_apres_nettoyage": {
+      "Benign": 825137,
+      "DoS attacks-GoldenEye": 41392,
+      "DoS attacks-Slowloris": 9712
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "DoS attacks-GoldenEye": 41392,
+      "DoS attacks-Slowloris": 9712
+    }
+  },
+  "Thursday-22-02-2018": {
+    "fichier": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 5610,
+    "doublons": 142013,
+    "classes_apres_nettoyage": {
+      "Benign": 900611,
+      "Brute Force -Web": 228,
+      "Brute Force -XSS": 79,
+      "SQL Injection": 34
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "Brute Force -Web": 228,
+      "Brute Force -XSS": 79,
+      "SQL Injection": 34
+    }
+  },
+  "Wednesday-14-02-2018": {
+    "fichier": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 3824,
+    "doublons": 373970,
+    "classes_apres_nettoyage": {
+      "Benign": 576680,
+      "SSH-Bruteforce": 94048,
+      "FTP-BruteForce": 53
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "SSH-Bruteforce": 94048,
+      "FTP-BruteForce": 53
+    }
+  },
+  "Wednesday-21-02-2018": {
+    "fichier": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 1048575,
+    "entetes_repetes": 0,
+    "timestamp_invalides": 0,
+    "nan_inf": 0,
+    "doublons": 487175,
+    "classes_apres_nettoyage": {
+      "Benign": 360809,
+      "DDOS attack-HOIC": 198861,
+      "DDOS attack-LOIC-UDP": 1730
+    },
+    "classes_apres_plafond": {
+      "DDOS attack-HOIC": 100000,
+      "Benign": 100000,
+      "DDOS attack-LOIC-UDP": 1730
+    }
+  },
+  "Wednesday-28-02-2018": {
+    "fichier": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+    "lignes_lues": 613104,
+    "entetes_repetes": 33,
+    "timestamp_invalides": 0,
+    "nan_inf": 6169,
+    "doublons": 208971,
+    "classes_apres_nettoyage": {
+      "Benign": 336510,
+      "Infilteration": 61421
+    },
+    "classes_apres_plafond": {
+      "Benign": 100000,
+      "Infilteration": 61421
+    }
+  }
+}
